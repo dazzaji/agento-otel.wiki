@@ -1,0 +1,1 @@
+Helpful research and other notes regarding producing good, clean, standard OpenTelemetry specifically for Lake Merritt and generally for a happy life :-)
